@@ -661,9 +661,8 @@ The dataset is synthetically generated and the model is not trained on real food
 
 # 👩‍💻 Author
 
-**Amitava Chatterjee**
+**Surajit Pahari**
 
-GitHub: **[@cloudsony999](https://github.com/cloudsony999)**
 
 ---
 
